@@ -1,0 +1,10 @@
+CREATE DATABASE IF NOT EXISTS controle_financeiro;
+USE controle_financeiro;
+
+CREATE TABLE transacoes (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    descricao VARCHAR(100) NOT NULL,
+    valor DECIMAL(10,2) NOT NULL,
+    tipo VARCHAR(10) NOT NULL,
+    data DATETIME DEFAULT CURRENT_TIMESTAMP
+);
